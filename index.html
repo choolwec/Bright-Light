@@ -233,6 +233,21 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 @media(max-width:360px){.enq{display:none}}
 @media(max-width:380px){.w{padding-inline:16px}.logo{font-size:1.1rem}.enq{font-size:.68rem;letter-spacing:.06em}.mb{font-size:.72rem;gap:.5rem}.btn{padding:.7rem 1rem;letter-spacing:.14em}.chk h2{font-size:1.6rem}.hv .s{width:50%}.filters button{padding:.5rem .9rem}}
 @media(min-width:601px) and (max-width:1000px){.band{padding-block:4.5rem}.hero .g{gap:2.6rem}.hv{max-width:640px}.gal{columns:3}}
+
+/* phone opening: photo stack */
+.hs{display:none}
+@media(max-width:900px){
+.hero{background:linear-gradient(180deg,var(--soft),#fff 70%);padding-top:1.4rem}
+.hv{display:none}
+.hs{display:block;margin:1.6rem 0 .4rem}
+.stack{position:relative;width:min(54vw,225px);aspect-ratio:3/4;margin:0 auto 2rem;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stack .sc{position:absolute;inset:0;border:7px solid #fff;background:#fff;box-shadow:0 22px 40px -18px rgba(0,0,0,.5);transition:transform .7s var(--ease),opacity .5s;cursor:grab;overflow:hidden}
+.stack .sc img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.stack .sc .t{position:absolute;left:8px;bottom:8px;background:#fff;color:var(--ink);padding:.3rem .65rem;font:500 .74rem var(--fb);letter-spacing:.16em;text-transform:uppercase}
+.hs .hint{text-align:center;font:500 .76rem var(--fb);letter-spacing:.2em;text-transform:uppercase;color:#555}
+.hero .t{display:flex;flex-direction:column}.hero .t .btns{order:4;margin-top:1.4rem}.hero .t .lede{order:5;margin-top:1.4rem}.hero .t .btns .btn{flex:1 1 100%}
+}
+@media(max-width:600px){.hero h1{font-size:clamp(2.3rem,11vw,3.2rem)}}
 </style></head><body>
 <div class="note" id="draftNote"><div class="w"><span><b>Draft preview.</b> Highlighted <span class="ph">[bracketed]</span> items are waiting on information from the owner.</span><span>Phone shown: 0974048815 (confirmed)</span></div></div>
 <header class="top" id="hdr"><div class="w">
@@ -249,6 +264,7 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 <section class="hero"><div class="w"><div class="g">
   <div class="t"><div class="cap pkc" style="margin-bottom:1.3rem">Garden venue and decoration &middot; Lusaka</div>
     <h1><span class="line"><span>Open-air</span></span><span class="line"><span>celebrations,</span></span><span class="line"><span><em>beautifully</em> done.</span></span></h1>
+    <div class="hs" aria-label="Photos of the garden, swipe to browse"><div class="stack" id="stack"></div><div class="hint">Swipe or tap the photos</div></div>
     <p class="lede">A private garden for up to 150 guests. Weddings, kitchen parties, bridal showers and every other kind of celebration, set among green lawn and palms, styled the way you imagined.</p>
     <div class="btns"><a class="btn pk" href="#venue">Explore the garden <i>&rarr;</i></a><a class="btn ghost" href="#packages">See packages</a></div></div>
   <div class="hv">
@@ -550,6 +566,19 @@ d.getElementById('lbClose').onclick=function(){lb.close()};d.getElementById('lbP
 lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
 // retry any photo that fails to load (patchy mobile data)
 d.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){var n=+(t.dataset.retry||0);if(n<3){t.dataset.retry=n+1;setTimeout(function(){var u=t.getAttribute('src').split('?')[0];t.src=u+'?r='+(n+1)},1200*(n+1))}}},true);
+// phone opening photo stack
+(function(){var st=d.getElementById('stack');if(!st)return;
+var P=[['8645','The garden','A garden wedding set-up with a draped head-table backdrop'],['6046','The shower','Pink sofa and floral backdrop for a bridal shower'],['8632','The wedding table','Draped head-table backdrop with a red aisle runner'],['6069','The lawn','Round tables with white chairs on the lawn under palm trees'],['8650','The aisle','Red aisle through the garden to a draped backdrop']];
+P.forEach(function(p,i){var c=d.createElement('div');c.className='sc';c.innerHTML='<img src="img/'+p[0]+'.jpg" alt="'+p[2]+'" draggable="false"'+(i<2?'':' loading="lazy"')+'><span class="t">'+p[1]+'</span>';st.appendChild(c)});
+var cards=[].slice.call(st.children),order=P.map(function(_,i){return i}),tilt=[0,3,-4,5,-3];
+function layout(){order.forEach(function(ci,pos){var c=cards[ci];if(c.dataset.fly)return;c.style.zIndex=10-pos;c.style.opacity=pos>3?0:1;c.style.transform='translate('+(pos*7)+'px,'+(pos*9)+'px) rotate('+(pos?tilt[pos]:0)+'deg) scale('+(1-pos*.04)+')'})}
+function next(dir){var ci=order.shift(),c=cards[ci];c.dataset.fly=1;c.style.transform='translate('+(dir*340)+'px,-30px) rotate('+(dir*18)+'deg)';c.style.opacity=0;order.push(ci);layout();setTimeout(function(){delete c.dataset.fly;c.style.transition='none';layout();void c.offsetWidth;c.style.transition=''},650)}
+layout();var sx=null,paused=false;
+st.addEventListener('pointerdown',function(e){sx=e.clientX;paused=true});
+st.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx;sx=null;next(dx<-30?-1:1);setTimeout(function(){paused=false},3000)});
+st.addEventListener('pointercancel',function(){sx=null;paused=false});
+if(!reduce)setInterval(function(){if(!paused&&scrollY<400&&!d.hidden&&d.querySelector('[data-page=home].on')&&innerWidth<=900)next(1)},4200);
+})();
 show();
 })();
 </script>
