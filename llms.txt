@@ -14,10 +14,10 @@
 - Currency: Zambian kwacha (ZMW). Prices are not yet published; ask for a quote
 
 ## Pages
-- [Home](https://bright-light-kohl.vercel.app/): overview, event types, check a date
-- [The Garden](https://bright-light-kohl.vercel.app/garden): the venue, what hire includes, tents, FAQ
-- [Decoration](https://bright-light-kohl.vercel.app/decoration): wedding and event decoration at other venues
-- [Packages and prices](https://bright-light-kohl.vercel.app/packages): packages (prices to be confirmed)
-- [Gallery](https://bright-light-kohl.vercel.app/gallery): photos of the garden and decoration work
-- [Reviews](https://bright-light-kohl.vercel.app/reviews): client reviews
-- [Contact](https://bright-light-kohl.vercel.app/contact): phone, WhatsApp, enquiry form, free viewings
+- [Home](https://bright-light-events.vercel.app/): overview, event types, check a date
+- [The Garden](https://bright-light-events.vercel.app/garden): the venue, what hire includes, tents, FAQ
+- [Decoration](https://bright-light-events.vercel.app/decoration): wedding and event decoration at other venues
+- [Packages and prices](https://bright-light-events.vercel.app/packages): packages (prices to be confirmed)
+- [Gallery](https://bright-light-events.vercel.app/gallery): photos of the garden and decoration work
+- [Reviews](https://bright-light-events.vercel.app/reviews): client reviews
+- [Contact](https://bright-light-events.vercel.app/contact): phone, WhatsApp, enquiry form, free viewings
