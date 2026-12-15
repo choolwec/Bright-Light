@@ -24,7 +24,7 @@ A static multi-page website (plain HTML, CSS and JavaScript). There is no build 
 - `assets/site.css`, `assets/site.js` - shared styles and scripts
 - `img/` - photos, video clips and posters
 - `vercel.json` - clean URLs, redirects, security headers (including a Content-Security-Policy: new external scripts, fonts or APIs must be allowed there) and caching
-- `robots.txt`, `sitemap.xml`, `llms.txt` - search and AI discovery. The canonical URLs, sitemap and schema use `https://bright-light-kohl.vercel.app`: replace it everywhere when a custom domain is added.
+- `robots.txt`, `sitemap.xml`, `llms.txt` - search and AI discovery. The canonical URLs, sitemap and schema use `https://bright-light-events.vercel.app`: replace it everywhere when a custom domain is added.
 
 ## Preview locally
 

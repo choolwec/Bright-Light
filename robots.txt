@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bright-light-kohl.vercel.app/sitemap.xml
+Sitemap: https://bright-light-events.vercel.app/sitemap.xml
