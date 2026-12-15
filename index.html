@@ -412,9 +412,12 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
       <div class="frow"><label for="type">Event<select id="type"><option>Wedding</option><option>Kitchen party</option><option>Bridal shower</option><option>Decoration only</option><option>Birthday or family event</option><option>Corporate or other event</option></select></label>
       <label for="guests">Guests (up to 150)<input id="guests" type="number" min="1" max="150" inputmode="numeric" placeholder="e.g. 80"></label></div>
       <label for="date">Preferred date<input id="date" placeholder="e.g. 18/07/2027"></label>
+      <label for="contactby">Your phone number or email<input id="contactby" required autocomplete="tel" placeholder="So we can reply"></label>
       <label for="msg">Anything else?<textarea id="msg" rows="3"></textarea></label>
-      <button class="btn pk" type="submit">Continue to WhatsApp <i>&rarr;</i></button>
-      <p class="fn" id="enqNote" hidden></p>
+      <input type="checkbox" id="botcheck" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px" aria-hidden="true">
+      <button class="btn pk" type="submit" id="sendBtn">Send enquiry <i>&rarr;</i></button>
+      <button class="btn ghost" type="button" id="waBtn">Or send on WhatsApp instead</button>
+      <p class="fn" id="enqNote" role="status" aria-live="polite" hidden></p>
     </form></div>
 </div></section></div>
 </main>
@@ -480,12 +483,22 @@ d.getElementById('chk').addEventListener('submit',function(e){e.preventDefault()
  if(dt){var p=dt.split('-');ds=p[2]+'/'+p[1]+'/'+p[0]}
  window.open(wa('Hello Bright Light Events, I would like to check availability for a '+ev.toLowerCase()+(ds?' on '+ds:'')+(gu?' for about '+gu+' guests':'')+'.'),'_blank')});
 // enquiry form
-var note=d.getElementById('enqNote'),enq=d.getElementById('enq');
+var note=d.getElementById('enqNote'),enq=d.getElementById('enq'),sendBtn=d.getElementById('sendBtn');
+// Contact form email via Web3Forms (free). Paste the access key from web3forms.com below.
+var W3KEY='YOUR_WEB3FORMS_ACCESS_KEY';
+function fv(i){return d.getElementById(i).value.trim()}
+function waText(){return 'Hello Bright Light Events, my name is '+fv('name')+'. I am planning a '+fv('type').toLowerCase()+(fv('guests')?' for about '+fv('guests')+' guests':'')+(fv('date')?' on '+fv('date'):'')+'.'+(fv('msg')?' '+fv('msg'):'')}
+function say(h,ok){note.hidden=false;note.style.color=ok?'#0b6b3a':'#a00020';note.innerHTML=h}
+d.getElementById('waBtn').addEventListener('click',function(){if(!enq.reportValidity())return;var u=wa(waText());say('Opening WhatsApp. If nothing opens, <a href="'+u+'" target="_blank" rel="noopener" style="color:var(--pk)">tap here to send your message</a>.',true);window.open(u,'_blank')});
 enq.addEventListener('submit',function(e){e.preventDefault();
- var m='Hello Bright Light Events, my name is '+d.getElementById('name').value.trim()+'. I am planning a '+d.getElementById('type').value.toLowerCase()+
- (d.getElementById('guests').value?' for about '+d.getElementById('guests').value+' guests':'')+(d.getElementById('date').value?' on '+d.getElementById('date').value:'')+'.'+(d.getElementById('msg').value?' '+d.getElementById('msg').value:'');
- var u=wa(m);note.hidden=false;note.innerHTML='Opening WhatsApp. If nothing opens, <a href="'+u+'" target="_blank" rel="noopener" style="color:var(--pk)">tap here to send your message</a>.';
- window.open(u,'_blank')});
+ if(d.getElementById('botcheck').checked)return;
+ var u=wa(waText());
+ if(W3KEY.indexOf('YOUR_')===0){say('Email sending is not switched on yet. <a href="'+u+'" target="_blank" rel="noopener" style="color:var(--pk)">Tap here to send this on WhatsApp</a>.',false);return}
+ sendBtn.disabled=true;sendBtn.firstChild.textContent='Sending... ';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3KEY,subject:'New enquiry from the Bright Light website',from_name:'Bright Light website',name:fv('name'),event:fv('type'),guests:fv('guests'),preferred_date:fv('date'),reply_to_phone_or_email:fv('contactby'),message:fv('msg'),botcheck:''})})
+ .then(function(r){return r.json()}).then(function(j){if(!j.success)throw new Error(j.message||'failed');enq.reset();say('Thank you, '+'we have your enquiry and will reply soon.',true)})
+ .catch(function(){say('Sorry, that did not send. Please <a href="'+u+'" target="_blank" rel="noopener" style="color:var(--pk)">send it on WhatsApp</a> or call 0974048815.',false)})
+ .finally(function(){sendBtn.disabled=false;sendBtn.firstChild.textContent='Send enquiry '})});
 // videos
 d.querySelectorAll('.vplay').forEach(function(b){var v=d.getElementById(b.dataset.for);b.addEventListener('click',function(){if(v.paused){v.play().catch(function(){});b.textContent='Pause'}else{v.pause();b.textContent='Play'}})});
 // gallery
