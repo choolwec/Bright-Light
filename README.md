@@ -13,7 +13,7 @@ A static, single-page-app style website (plain HTML, CSS and JavaScript). There 
 ## Before going live
 
 - **Draft banner:** in `index.html`, change `var DRAFT=true` to `false` to hide the purple "Draft preview" bar.
-- **Phone / WhatsApp number:** set in two places in `index.html`: `NUM` in the script (format `260974048815`, no plus sign) and the visible `0974048815` / `tel:+260974048815` links. This number has not yet been confirmed for public use. Confirm it with the owner first.
+- **Phone / WhatsApp number:** 0974048815 (confirmed for public use). To change it, edit `NUM` in the script (format `260974048815`) and the `tel:` links and visible number in `index.html`.
 - **Placeholders:** every purple dashed `[bracketed]` item (prices, address, hire hours, deposit terms, owner story, reviews, social links) is waiting for real information. Search `class="ph"` in `index.html` and replace each one.
 - Photographs are unedited originals. Wedding-day photos by Sprobest Media are credited on the page.
 
