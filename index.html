@@ -240,10 +240,10 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 .hero{background:linear-gradient(180deg,var(--soft),#fff 70%);padding-top:1.4rem}
 .hv{display:none}
 .hs{display:block;margin:1.6rem 0 .4rem}
-.stack{position:relative;width:min(54vw,225px);aspect-ratio:3/4;margin:0 auto 2rem;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.stack .sc{position:absolute;inset:0;border:7px solid #fff;background:#fff;box-shadow:0 22px 40px -18px rgba(0,0,0,.5);transition:transform .7s var(--ease),opacity .5s;cursor:grab;overflow:hidden}
-.stack .sc img{width:100%;height:100%;object-fit:cover;pointer-events:none}
-.stack .sc .t{position:absolute;left:8px;bottom:8px;background:#fff;color:var(--ink);padding:.3rem .65rem;font:500 .74rem var(--fb);letter-spacing:.16em;text-transform:uppercase}
+.pstack{position:relative;width:min(54vw,225px);aspect-ratio:3/4;margin:0 auto 2rem;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.pstack .sc{position:absolute;inset:0;border:7px solid #fff;background:#fff;box-shadow:0 22px 40px -18px rgba(0,0,0,.5);transition:transform .7s var(--ease),opacity .5s;cursor:grab;overflow:hidden}
+.pstack .sc img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.pstack .sc .t{position:absolute;left:8px;bottom:8px;background:#fff;color:var(--ink);padding:.3rem .65rem;font:500 .74rem var(--fb);letter-spacing:.16em;text-transform:uppercase}
 .hs .hint{text-align:center;font:500 .76rem var(--fb);letter-spacing:.2em;text-transform:uppercase;color:#555}
 .hero .t{display:flex;flex-direction:column}.hero .t .btns{order:4;margin-top:1.4rem}.hero .t .lede{order:5;margin-top:1.4rem}.hero .t .btns .btn{flex:1 1 100%}
 }
@@ -264,7 +264,7 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 <section class="hero"><div class="w"><div class="g">
   <div class="t"><div class="cap pkc" style="margin-bottom:1.3rem">Garden venue and decoration &middot; Lusaka</div>
     <h1><span class="line"><span>Open-air</span></span><span class="line"><span>celebrations,</span></span><span class="line"><span><em>beautifully</em> done.</span></span></h1>
-    <div class="hs" aria-label="Photos of the garden, swipe to browse"><div class="stack" id="stack"></div><div class="hint">Swipe or tap the photos</div></div>
+    <div class="hs" aria-label="Photos of the garden, swipe to browse"><div class="pstack" id="stack"></div><div class="hint">Swipe or tap the photos</div></div>
     <p class="lede">A private garden for up to 150 guests. Weddings, kitchen parties, bridal showers and every other kind of celebration, set among green lawn and palms, styled the way you imagined.</p>
     <div class="btns"><a class="btn pk" href="#venue">Explore the garden <i>&rarr;</i></a><a class="btn ghost" href="#packages">See packages</a></div></div>
   <div class="hv">
