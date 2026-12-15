@@ -297,7 +297,7 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 <section class="band"><div class="w stack-lg center">
   <div class="cap pkc rv">Walk the garden</div><h2 class="rv">Follow the <em>red aisle.</em></h2>
   <p class="lede rv">A short walk from the lawn to the bridal backdrop, set up for a bridal shower at our garden.</p>
-  <div class="vid rv"><video id="v1" muted loop playsinline preload="none" poster="img/walk-poster.jpg" aria-label="Walk through the garden along the red aisle to a bridal shower backdrop"><source src="img/walk.webm" type="video/webm"><source src="img/walk.mp4" type="video/mp4"></video><button class="vplay" data-for="v1">Play</button></div>
+  <div class="vid rv"><video id="v1" muted loop playsinline preload="none" poster="img/walk-poster.jpg" aria-label="Walk through the garden along the red aisle to a bridal shower backdrop"><source src="img/walk.mp4" type="video/mp4"></video><button class="vplay" data-for="v1">Play</button></div>
 </div></section>
 
 <section class="band soft" style="padding-bottom:5rem"><div class="head w"><h2 class="rv">From the <em>garden.</em></h2><div class="nav"><button id="pr" aria-label="Previous">&larr;</button> <button id="nx" aria-label="Next">&rarr;</button></div></div>
@@ -548,6 +548,8 @@ function step(n){cur=(cur+n+vis.length)%vis.length;upd()}
 gal.addEventListener('click',function(e){var b=e.target.closest('button');if(b)openLb(b.dataset.i)});
 d.getElementById('lbClose').onclick=function(){lb.close()};d.getElementById('lbPrev').onclick=function(){step(-1)};d.getElementById('lbNext').onclick=function(){step(1)};
 lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+// retry any photo that fails to load (patchy mobile data)
+d.addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='IMG'){var n=+(t.dataset.retry||0);if(n<3){t.dataset.retry=n+1;setTimeout(function(){var u=t.getAttribute('src').split('?')[0];t.src=u+'?r='+(n+1)},1200*(n+1))}}},true);
 show();
 })();
 </script>
