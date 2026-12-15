@@ -216,7 +216,7 @@ body[data-pg=home] .fcta,body[data-pg=contact] .fcta,body[data-pg=packages] .fct
 
 /* phones */
 @media(max-width:640px){.note .w span:last-child{display:none}.note{font-size:.8rem;text-align:center}.note .w{justify-content:center}}
-@media(max-width:600px){.filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-22px;padding-inline:22px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filters button{white-space:nowrap;flex:0 0 auto}.gal{columns:2;column-gap:.6rem}.gal button{margin-bottom:.6rem}
+@media(max-width:600px){.filters{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.filters button{padding:.5rem .4rem;font-size:.72rem;letter-spacing:.1em;line-height:1.25;min-height:46px}.filters button:last-child{grid-column:1/-1}.gal{columns:2;column-gap:.6rem}.gal button{margin-bottom:.6rem}
 .band{padding-block:3.2rem}.pagehead{padding-block:2.6rem 1rem}
 .pband{height:min(70svh,560px)}.pband .over{padding:5rem 0 2rem}
 .hero{padding-block:2rem 1rem}.facts{margin-top:2rem}.facts .w{gap:.5rem 1.4rem}
