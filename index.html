@@ -203,7 +203,7 @@ footer{border-top:1px solid var(--ink);padding-block:3rem 6rem}
 footer .big2{font-family:var(--fd);font-size:clamp(2.6rem,9vw,7rem);line-height:.95;margin-bottom:2rem}
 footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem;color:var(--mute);font-size:1rem}
 footer .cols a{text-decoration:none}footer .cols a:hover{color:var(--pk)}
-body[data-pg=home] .fcta,body[data-pg=contact] .fcta{display:none}
+body[data-pg=home] .fcta,body[data-pg=contact] .fcta,body[data-pg=packages] .fcta,body[data-pg=decoration] .fcta{display:none}
 /* dock */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:.5rem;padding:.6rem max(12px,env(safe-area-inset-left,0px)) calc(.6rem + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);transform:translateY(100%);transition:transform .4s var(--ease)}
 .dock.show{transform:none}.dock .btn{flex:1;min-height:46px;padding:.5rem .6rem;font-size:.74rem;letter-spacing:.1em}
@@ -272,7 +272,7 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
     <div class="s"><div class="m"><img src="img/6046.jpg" alt="A pink velvet sofa with a floral backdrop for a bridal shower" width="1600" height="900" style="object-position:50% 60%"><span class="tag">The shower</span></div></div>
   </div>
 </div></div>
-<div class="facts"><div class="w cap"><span>Up to 150 guests</span><span>Weddings</span><span>Kitchen parties</span><span>Bridal showers</span><span>Decoration at any venue</span></div></div></section>
+</section>
 
 <section class="chk" id="check" aria-label="Check your date"><div class="w"><form id="chk">
   <h2>Check your <em>date</em></h2>
@@ -282,39 +282,14 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
   <button class="btn pk" type="submit">Ask on WhatsApp <i>&rarr;</i></button>
 </form></div></section>
 
-<section class="band"><div class="w"><div class="cap pkc rv" style="margin-bottom:1rem">Events</div><h2 class="rv" style="margin-bottom:2.6rem">What we <em>host.</em></h2>
+<section class="band"><div class="w"><div class="cap pkc rv" style="margin-bottom:1rem">Events</div><h2 class="rv" style="margin-bottom:1rem">What we <em>host.</em></h2><p class="lede rv" style="margin-bottom:2rem">Birthdays and corporate events too. Anything worth celebrating.</p>
 <div class="rows rv" id="rows">
-  <a class="row" href="#contact" data-img="img/8632.jpg"><span class="n">01</span><h3>Weddings</h3><p>Ceremony and reception in one garden.</p></a>
-  <a class="row" href="#contact" data-img="img/6073.jpg"><span class="n">02</span><h3>Kitchen parties</h3><p>Simple for a committee to plan and budget.</p></a>
-  <a class="row" href="#contact" data-img="img/6047.jpg"><span class="n">03</span><h3>Bridal showers</h3><p>Backdrops, sofas and florals on the lawn.</p></a>
-  <a class="row" href="#contact" data-img="img/6074.jpg"><span class="n">04</span><h3>Other celebrations</h3><p>Birthdays, corporate events and more.</p></a>
+  <a class="row" href="#venue" data-img="img/8632.jpg"><span class="n">01</span><h3>Weddings</h3><p>Ceremony and reception in one garden.</p></a>
+  <a class="row" href="#venue" data-img="img/6073.jpg"><span class="n">02</span><h3>Kitchen parties</h3><p>Simple for a committee to plan and budget.</p></a>
+  <a class="row" href="#venue" data-img="img/6047.jpg"><span class="n">03</span><h3>Bridal showers</h3><p>Backdrops, sofas and florals on the lawn.</p></a>
+  <a class="row" href="#decoration" data-img="img/5992.jpg"><span class="n">04</span><h3>Decoration</h3><p>At our garden, or at your own venue.</p></a>
   <div class="pv" id="pv"><img id="pvi" src="img/8632.jpg" alt=""></div>
 </div></div></section>
-
-<section class="pband"><img class="par2" src="img/6069.jpg" alt="Round tables with white chairs on the lawn under palm trees"><div class="over"><div class="w"><h2 class="rv">Photographs that look like the day <em>felt.</em></h2></div></div></section>
-
-<section class="band"><div class="w g2"><div class="rv"><div class="big">150</div><div class="cap" style="margin-top:1rem">guests, at most</div></div>
-  <div class="rv"><div class="cap pkc" style="margin-bottom:1rem">The garden</div><h2 style="margin-bottom:1.4rem">Green lawn, gentle shade, <em>white chairs.</em></h2>
-  <p class="lede">Guests arrive onto grass and sunlight instead of a hall with the curtains drawn. Your colours, your set-up, and room for everyone you love.</p>
-  <ul class="dl"><li><span>Location</span><span>Meanwood Ibex, Lusaka</span></li><li><span>Hire hours</span><span class="ph">[times]</span></li><li><span>Tent cover</span><span>Optional extra <span class="ph">[price]</span></span></li><li><span>Viewings</span><span>Free, just contact us</span></li></ul>
-  <div class="btns" style="margin-top:1.6rem"><a class="btn ghost" href="#venue">Explore the garden <i>&rarr;</i></a></div></div></div></section>
-
-<section class="band soft"><div class="w stack-lg">
-  <div class="head" style="margin:0"><div class="stack"><div class="cap pkc rv">Prices at a glance</div><h2 class="rv">Know what to expect, <em>before you ask.</em></h2></div><a class="btn ghost rv" href="#packages">All packages <i>&rarr;</i></a></div>
-  <div class="cards rv">
-    <article class="card"><span class="cap pkc">Weddings</span><h3>Garden hire</h3><div class="pr"><span class="ph">[ZMW from]</span></div><p>Up to <span class="ph">[guests]</span> guests.</p></article>
-    <article class="card"><span class="cap pkc">Kitchen parties</span><h3>Garden hire</h3><div class="pr"><span class="ph">[ZMW from]</span></div><p>Up to <span class="ph">[guests]</span> guests.</p></article>
-    <article class="card"><span class="cap pkc">Bridal showers</span><h3>Garden hire</h3><div class="pr"><span class="ph">[ZMW from]</span></div><p>Up to <span class="ph">[guests]</span> guests.</p></article>
-    <article class="card"><span class="cap pkc">Decoration</span><h3>At your venue</h3><div class="pr"><span class="ph">[ZMW from]</span></div><p>Quote based on your design and venue.</p></article>
-  </div>
-  <p style="font-size:.9rem;color:var(--mute)">Your final quote depends on date, guest numbers and extras such as a tent. <span class="ph">[Confirm price ranges with the owner]</span></p>
-</div></section>
-
-<section class="band"><div class="w stack-lg center">
-  <div class="cap pkc rv">Walk the garden</div><h2 class="rv">Follow the <em>red aisle.</em></h2>
-  <p class="lede rv">A short walk from the lawn to the bridal backdrop, set up for a bridal shower at our garden.</p>
-  <div class="vid rv"><video id="v1" muted loop playsinline preload="none" poster="img/walk-poster.jpg" aria-label="Walk through the garden along the red aisle to a bridal shower backdrop"><source src="img/walk.mp4" type="video/mp4"></video><button class="vplay" data-for="v1">Play</button></div>
-</div></section>
 
 <section class="band soft" style="padding-bottom:5rem"><div class="head w"><h2 class="rv">From the <em>garden.</em></h2><div class="nav"><button id="pr" aria-label="Previous">&larr;</button> <button id="nx" aria-label="Next">&rarr;</button></div></div>
 <div class="rail" id="rail">
@@ -326,26 +301,12 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
   <figure><div class="f"><img src="img/8630.jpg" alt="Gold centrepiece and place settings" loading="lazy"></div><figcaption class="cap">The details</figcaption></figure>
 </div></section>
 
-<section class="band"><div class="w split rev">
-  <div class="pic wide rv"><div class="frame"><img class="par" src="img/6047.jpg" alt="Pink velvet sofa in front of a draped backdrop with tall floral stands" loading="lazy"></div></div>
-  <div class="stack-lg"><div class="cap pkc rv">Two ways to work with us</div><h2 class="rv">Already have a venue? We will still make it <em>beautiful.</em></h2>
-  <p class="lede rv">Bright Light Events also designs and installs wedding and event decoration at other venues. Backdrops, floral pieces, aisle styling and table settings, delivered and set up for you.</p>
-  <div class="btns rv"><a class="btn ghost" href="#decoration">Explore decoration <i>&rarr;</i></a></div></div></div></section>
-
-<section class="band dark"><div class="w stack-lg"><div class="stack"><div class="cap rv" style="color:#ff5fa8">How booking works</div><h2 class="rv">From first message to <em>the big day.</em></h2></div>
-  <ol class="steps">
-    <li class="rv"><b>Message us</b><span>Tell us the event, your date and how many guests. <span class="ph">[confirm reply time]</span></span></li>
-    <li class="rv" style="--d:.1s"><b>Visit the garden</b><span>Walk the lawn, see where everything will sit and ask every question.</span></li>
-    <li class="rv" style="--d:.2s"><b>Secure your date</b><span>Confirm with a deposit. <span class="ph">[deposit and payment terms]</span></span></li>
-    <li class="rv" style="--d:.3s"><b>Enjoy your day</b><span>We set up, you celebrate. <span class="ph">[set-up and clear-down times]</span></span></li>
-  </ol></div></section>
-
 <section class="band"><div class="w split">
   <div class="pic rv"><div class="frame"><img class="par" src="img/6070.jpg" alt="A tall floral centrepiece with raspberry napkins on a round table" loading="lazy"></div></div>
   <div class="stack-lg"><div class="cap pkc rv">Meet the host</div><h2 class="rv">A family-run garden, cared for by Beauty Cheelo.</h2>
   <p class="lede rv"><span class="ph">[Two or three sentences in the owner's own words: why she started, what she loves about hosting, how long she has been doing it.]</span></p></div></div></section>
 
-<section class="band soft q"><div class="w rv"><div class="cap pkc" style="margin-bottom:1.4rem">Kind words</div><blockquote><span class="ph" style="font-style:normal">[Client review]</span></blockquote><p class="cap" style="margin-top:1.5rem"><span class="ph">[First name, event]</span></p><div class="btns" style="justify-content:center;margin-top:1.6rem"><a class="btn ghost" href="#reviews">Read reviews</a></div></div></section>
+<section class="band soft q"><div class="w rv"><div class="cap pkc" style="margin-bottom:1.4rem">Kind words</div><blockquote><span class="ph" style="font-style:normal">[Client review]</span></blockquote><p class="cap" style="margin-top:1.5rem"><span class="ph">[First name, event]</span></p></div></section>
 
 </div>
 
@@ -355,40 +316,23 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 <section class="band" style="padding-top:3rem"><div class="w split">
   <div class="pic wide rv"><div class="frame"><img class="par" src="img/8653.jpg" alt="Gold centrepiece and place settings on a round table with a draped backdrop behind" loading="lazy" style="object-position:0 100%"></div></div>
   <div class="stack-lg"><h2 class="rv">At a glance</h2>
-  <ul class="ticks rv"><li><b>Capacity:</b> up to 150 guests</li><li><b>Location:</b> 277 Meanwood Ibex, Lusaka</li><li><b>Hire hours:</b> <span class="ph">[start to end time]</span></li><li><b>Parking and access:</b> <span class="ph">[details]</span></li><li><b>Toilets:</b> 2 on site. <b>Power:</b> <span class="ph">[details]</span></li><li><b>Music and noise:</b> <span class="ph">[finish time and noise rule]</span>. Music is not included, but we work with a DJ you can hire.</li><li><b>Food:</b> not included. Bring your own caterer.</li></ul>
-  <div class="btns rv"><a class="btn pk" href="#contact">Book a viewing <i>&rarr;</i></a></div></div></div></section>
+  <ul class="ticks rv"><li><b>Capacity:</b> up to 150 guests</li><li><b>Location:</b> 277 Meanwood Ibex, Lusaka</li><li><b>Hire hours:</b> <span class="ph">[start to end time]</span></li><li><b>Parking and access:</b> <span class="ph">[details]</span></li><li><b>Toilets:</b> 2 on site. <b>Power:</b> <span class="ph">[details]</span></li><li><b>Finish time and noise:</b> <span class="ph">[finish time and noise rule]</span></li></ul></div></div></section>
 <section class="band soft"><div class="w stack-lg center"><div class="cap pkc rv">See it moving</div><h2 class="rv">The tables, <em>up close.</em></h2>
   <div class="vid rv"><video id="v2" muted loop playsinline preload="none" poster="img/tables-poster.jpg" aria-label="Round tables and white chairs set out across the garden lawn"><source src="img/tables.mp4" type="video/mp4"></video><button class="vplay" data-for="v2">Play</button></div></div></section>
 <section class="band"><div class="w split rev">
   <div class="pic rv"><div class="frame"><img class="par" src="img/8632.jpg" alt="A draped white and terracotta head-table backdrop with gold chairs and a red aisle runner" loading="lazy" style="object-position:50% 100%"></div></div>
-  <div class="stack-lg"><div class="cap pkc rv">Included</div><h2 class="rv">What hire <em>includes</em></h2><p class="lede rv">Everything you see in our photos is included in your hire. Your quote will confirm any extras.</p>
-  <ul class="ticks rv"><li>Round tables and white chairs</li><li>Table linen, napkins and place settings</li><li>Aisle runner and arch</li><li>Centrepieces and floral styling</li><li>Backdrop and sofa set-up</li><li>Staff on the day <span class="ph">[confirm]</span></li><li>Everything you see in our photos is included. Tents are an extra cost. Food and music are not included.</li></ul></div></div></section>
+  <div class="stack-lg"><div class="cap pkc rv">Included</div><h2 class="rv">What hire <em>includes</em></h2><p class="lede rv">Everything you see in our photos is included. Food, music and tents are not: bring your own caterer, or hire the DJ we work with.</p>
+  <ul class="ticks rv"><li>Round tables and white chairs</li><li>Table linen, napkins and place settings</li><li>Aisle runner and arch</li><li>Centrepieces and floral styling</li><li>Backdrop and sofa set-up</li><li>Staff on the day <span class="ph">[confirm]</span></li></ul></div></div></section>
 <section class="band soft"><div class="w split">
   <div class="stack-lg"><div class="cap pkc rv">Weather</div><h2 class="rv">Rain <em>or shine.</em></h2>
   <p class="lede rv">Lusaka's wet season runs roughly from November to April. A white stretch tent over the lawn, as pictured, gives shade and cover. It is an optional extra at an additional cost: <span class="ph">[Tent price]</span>.</p>
-  <p class="rv">Ask us about a tent for your date. <span class="ph">[alternative date policy for heavy rain]</span></p></div>
+  <p class="rv"><span class="ph">[alternative date policy for heavy rain]</span></p></div>
   <div class="pic wide rv"><div class="frame"><img class="par" src="img/t1.jpg" alt="A white stretch tent over round tables on the lawn, seen from the paved driveway" loading="lazy"></div></div></div></section>
-<section class="band"><div class="w stack-lg"><div class="stack"><div class="cap pkc rv">Under cover</div><h2 class="rv">A full set-up, <em>with tent cover.</em></h2><p class="lede rv">A tent can turn the lawn into a covered dining room. Tents are an optional extra. <span class="ph">[Tent sizes, guest numbers and prices]</span></p></div>
-  <div class="vgrid">
-    <div class="pic wide rv"><div class="frame"><img src="img/m1.jpg" alt="A white frame tent over round tables on the lawn" loading="lazy"></div></div>
-    <div class="pic wide rv" style="--d:.12s"><div class="frame"><img src="img/m4.jpg" alt="Head table with gold oval chairs and a hoop backdrop inside the tent" loading="lazy"></div></div>
-    <div class="pic wide rv" style="--d:.24s"><div class="frame"><img src="img/m3.jpg" alt="A red aisle runner under the tent between round tables" loading="lazy"></div></div>
-  </div></div></section>
-<section class="band soft"><div class="w stack-lg"><div class="stack"><div class="cap pkc rv">Styled for a wedding day</div><h2 class="rv">Every detail, <em>set on the lawn.</em></h2><p class="lede rv">Draped head tables, gold centrepieces, white loop chairs and a hand-finished cake table. Your colours, your design.</p></div>
-  <div class="vgrid">
-    <div class="pic wide rv"><div class="frame"><img src="img/8634.jpg" alt="Head table with white drapes, terracotta and gold fabric" loading="lazy" style="object-position:0 100%"></div></div>
-    <div class="pic wide rv" style="--d:.12s"><div class="frame"><img src="img/8637.jpg" alt="A tiered wedding cake with gold initials" loading="lazy" style="object-position:0 100%"></div></div>
-    <div class="pic wide rv" style="--d:.24s"><div class="frame"><img src="img/8655.jpg" alt="A gold hoop arch draped in gold fabric with flowers" loading="lazy" style="object-position:50% 100%"></div></div>
-  </div><p style="font-size:.85rem;color:var(--mute)">Photography: Sprobest Media.</p></div></section>
 <section class="band"><div class="w stack-lg" style="max-width:860px"><div class="stack"><div class="cap pkc rv">FAQ</div><h2 class="rv">Questions, <em>answered.</em></h2></div>
   <div class="rv">
-    <details><summary>How many guests can the garden hold?</summary><p>Up to 150 guests.</p></details>
-    <details><summary>Can I see the garden first?</summary><p>Yes. Viewings are free. Just contact us and we will show you the lawn, the set-up options and where everything goes. <span class="ph">[viewing days and times]</span></p></details>
+    <details><summary>Can I see the garden first?</summary><p>Yes, viewings are free. Just contact us. <span class="ph">[viewing days and times]</span></p></details>
     <details><summary>How do I secure my date?</summary><p><span class="ph">[Deposit amount, payment deadline and cancellation terms]</span></p></details>
-    <details><summary>What if it rains?</summary><p>A tent can cover the lawn. Tents are an extra cost. <span class="ph">[alternative date policy]</span></p></details>
-    <details><summary>Can I bring my own caterer, DJ or decorator?</summary><p>Yes. You are welcome to bring your own caterer, DJ and anything else you need. Food and music are not included in hire. If you would like a DJ, we work with one you can hire. <span class="ph">[alcohol policy]</span></p></details>
-    <details><summary>Until what time can we stay?</summary><p><span class="ph">[Finish time and noise rules]</span></p></details>
-    <details><summary>Do you decorate at other venues?</summary><p>Yes. See our <a href="#decoration" style="color:var(--pk)">decoration service</a>.</p></details>
+    <details><summary>Can I bring my own caterer, DJ or decorator?</summary><p>Yes, bring anyone you like. <span class="ph">[alcohol policy]</span></p></details>
   </div></div></section>
 </div>
 
@@ -400,17 +344,12 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
   <div class="pic wide rv"><div class="frame"><img class="par" src="img/6047.jpg" alt="Pink velvet sofa with draped backdrop, floral columns and a bridal shower sign" loading="lazy"></div></div>
   <div class="stack-lg"><h2 class="rv">Backdrops that <em>photograph</em> beautifully.</h2><p class="lede rv">From soft blush bridal shower scenes to full wedding styling, we build the look from your colours and your guest list.</p>
   <ul class="ticks rv"><li>Backdrops, drapes and printed signs</li><li>Floral stands, arrangements and centrepieces</li><li>Sofas, rugs and seating areas</li><li>Aisle styling, arches and table settings</li><li><span class="ph">[Add or remove services]</span></li></ul></div></div></section>
-<section class="band soft" style="padding-block:4rem"><div class="w vgrid">
-  <div class="pic rv"><div class="frame"><img src="img/6065.jpg" style="aspect-ratio:4/5" alt="Pink sofa backdrop with floral stands" loading="lazy"></div></div>
-  <div class="pic rv" style="--d:.12s"><div class="frame"><img src="img/6066.jpg" style="aspect-ratio:4/5" alt="Draped backdrop with roses and a sofa on a white rug" loading="lazy"></div></div>
-  <div class="pic rv" style="--d:.24s"><div class="frame"><img src="img/6071.jpg" style="aspect-ratio:4/5" alt="Table centrepiece with pink roses and raspberry napkins" loading="lazy"></div></div></div></section>
 <section class="band"><div class="w stack-lg">
   <div class="split rev"><div class="pic rv"><div class="frame"><img class="par" src="img/5970.jpg" alt="A floral ceremony arch with white and navy drapes, valley view behind" loading="lazy"></div></div>
   <div class="stack-lg"><div class="cap pkc rv">On location</div><h2 class="rv">Ceremonies <em>with a view.</em></h2><p class="lede rv">Hilltop terraces, hotel halls, gardens and marquees. We style the space around its setting, from an arch framed by the valley to a floral aisle indoors.</p></div></div>
-  <div class="vgrid"><div class="pic rv"><div class="frame"><img src="img/5974.jpg" style="aspect-ratio:4/5" alt="Ceremony arch with two chairs dressed in white fabric and flowers" loading="lazy"></div></div>
-  <div class="pic rv" style="--d:.12s"><div class="frame"><img src="img/5932.jpg" style="aspect-ratio:4/5" alt="Indoor ceremony aisle with white floral stands and a floral arch" loading="lazy"></div></div></div></div></section>
-<section class="band soft"><div class="w stack-lg center"><div class="cap pkc rv">On location</div><h2 class="rv">A ceremony arch, <em>in motion.</em></h2>
-  <p class="lede rv">Our decoration at a hilltop terrace venue. This is not our garden: it shows what we can do at your venue.</p>
+  </div></section>
+<section class="band soft"><div class="w stack-lg center"><h2 class="rv">A ceremony arch, <em>in motion.</em></h2>
+  <p class="lede rv">Filmed at a hilltop terrace venue, not our garden.</p>
   <div class="vid rv"><video id="v3" muted loop playsinline preload="none" poster="img/terrace-poster.jpg" aria-label="A draped ceremony arch on a hilltop terrace with a valley view"><source src="img/terrace.mp4" type="video/mp4"></video><button class="vplay" data-for="v3">Play</button></div></div></section>
 <section class="band dark"><div class="w stack-lg"><div class="stack"><div class="cap rv" style="color:#ff5fa8">The process</div><h2 class="rv">How it <em>works.</em></h2></div>
   <ol class="steps"><li class="rv"><b>Tell us your vision</b><span>Share your date, colours, venue and any inspiration photos.</span></li><li class="rv" style="--d:.1s"><b>Receive a quote</b><span>A clear quote for your set-up. <span class="ph">[starting prices]</span></span></li><li class="rv" style="--d:.2s"><b>We install</b><span>We arrive early, set up and finish before your guests do.</span></li><li class="rv" style="--d:.3s"><b>You celebrate</b><span>Collection after the event. <span class="ph">[collection arrangements]</span></span></li></ol>
@@ -426,11 +365,10 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
     <article class="card rv"><h3>Garden hire</h3><div class="pr"><span class="ph">[ZMW starting price]</span></div><small>for up to <span class="ph">[guests]</span> guests</small><p>The garden for your event, with tables and chairs. <span class="ph">[inclusions]</span></p></article>
     <article class="card feat rv"><span class="badge">Most requested</span><h3>Garden and decoration</h3><div class="pr"><span class="ph">[ZMW starting price]</span></div><small>for up to 150 guests</small><p>Hire plus styling: backdrop, centrepieces, aisle and tables. <span class="ph">[inclusions]</span></p></article>
     <article class="card rv"><h3>Decoration only</h3><div class="pr"><span class="ph">[ZMW starting price]</span></div><small>at your venue</small><p>We design and install at the venue you have chosen. <span class="ph">[inclusions]</span></p></article>
-    <article class="card rv"><h3>Kitchen parties</h3><div class="pr"><span class="ph">[ZMW starting price]</span></div><small>for up to <span class="ph">[guests]</span> guests</small><p>A simple package for committees. <span class="ph">[inclusions]</span></p></article>
-  </div>
+      </div>
   <div class="rv" style="max-width:760px"><h3 style="margin-bottom:1rem">Good to know</h3><ul class="ticks"><li>Deposit to secure your date: <span class="ph">[amount or %]</span></li><li>Balance due: <span class="ph">[deadline]</span></li><li>Cancellation and date changes: <span class="ph">[terms]</span></li><li>Extras (stretch tent and frame tent, extra hours, lighting) are charged separately: <span class="ph">[Tent price]</span> <span class="ph">[price list]</span></li><li>Not included: food and music. Bring your own caterer, or hire the DJ we work with.</li></ul></div>
   <div class="btns rv"><a class="btn pk wa" href="#">Ask for a quote on WhatsApp <i>&rarr;</i></a><a class="btn ghost" href="#contact">Use the enquiry form</a></div>
-  <p class="lede rv">Planning a kitchen party? Ask for a one-page summary that is easy to share in your group chat. <span class="ph">[prepare summary]</span></p>
+  
 </div></section></div>
 
 <!-- GALLERY -->
@@ -439,6 +377,7 @@ h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)
 <section style="padding-bottom:6rem"><div class="w">
   <div class="filters" role="group" aria-label="Filter photos"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="garden">The garden</button><button aria-pressed="false" data-f="tables">Table settings</button><button aria-pressed="false" data-f="decor">Backdrops and decor</button><button aria-pressed="false" data-f="elsewhere">At other venues</button></div>
   <div class="gal" id="gal"></div>
+  <div style="text-align:center;margin-top:1.6rem"><button class="btn ghost" id="more" type="button">Show more photos</button></div>
   <p style="margin-top:1.5rem;font-size:.85rem;color:var(--mute)">Wedding-day photography: Sprobest Media.</p>
   <p class="lede" style="margin-top:.5rem"><span class="ph">[More photos wanted: evening lighting, ceremony set-up, entrance, wedding days]</span></p>
 </div></section>
@@ -527,7 +466,7 @@ addEventListener('hashchange',show);
 var dock=d.getElementById('dock'),fab=d.getElementById('fab'),pars=[].slice.call(d.querySelectorAll('.par')),p2=d.querySelector('.par2'),tick=false;
 function onScroll(){var y=scrollY;var s=y>500;dock.classList.toggle('show',s);fab.classList.toggle('show',s);
  if(!reduce){pars.forEach(function(im){var r=im.parentNode.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var p=(r.top+r.height/2-innerHeight/2)/innerHeight;im.style.transform='scale(1.1) translateY('+(p*-24).toFixed(1)+'px)'});
-  var b=p2.parentNode.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight)p2.style.transform='translateY('+(((b.top+b.height/2-innerHeight/2)/innerHeight)*-60).toFixed(0)+'px)'}
+  if(p2){var b=p2.parentNode.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight)p2.style.transform='translateY('+(((b.top+b.height/2-innerHeight/2)/innerHeight)*-60).toFixed(0)+'px)'}}
  tick=false}
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
 // index hover preview
@@ -553,10 +492,10 @@ d.querySelectorAll('.vplay').forEach(function(b){var v=d.getElementById(b.datase
 var G=[['m1','garden','Frame tent over round tables on the lawn'],['m4','decor','Head table with gold oval chairs and hoop backdrop'],['8645','garden','Garden wedding with draped backdrop among tall trees'],['8632','decor','Draped head-table backdrop with red aisle'],['6046','decor','Pink sofa and floral backdrop'],['8630','tables','Gold centrepiece and place settings'],['8650','garden','Red aisle through the garden'],['m3','garden','Red aisle under the tent'],['8634','decor','Head table with terracotta and gold drapes'],['6070','tables','Floral centrepiece with raspberry napkins'],['8637','tables','Wedding cakes with gold initials'],['m2','garden','Tent and round tables with white loop chairs'],['8651','garden','Round table with white loop chairs'],['8655','decor','Gold hoop arch with draped fabric'],['m5','tables','Overhead view of a table with gold chargers'],['6069','garden','Round tables on the lawn under palm trees'],['8653','tables','Table setting with a draped backdrop behind'],['m6','decor','Floral arch on the paved area'],['8646','decor','Floral arch with a bench'],['6075','garden','Red aisle runner across the lawn'],['t1','garden','White stretch tent over the garden'],['6065','decor','Backdrop with roses and floral stands'],['6071','tables','Table set with charger plates and roses'],['6073','garden','Tables and white chairs with palms behind'],['t2','tables','Tent over round tables with a gold centrepiece'],['6047','decor','Bridal shower backdrop on a white rug'],['6074','garden','Garden set-up under a blue sky'],['t3','tables','Table with terracotta napkins under the tent'],['6066','decor','Draped backdrop with sofa'],['6072','tables','Place settings with raspberry napkins'],['t4','tables','Gold centrepiece and terracotta napkins'],['5992','elsewhere','Hilltop terrace ceremony arch overlooking the valley'],['5970','elsewhere','Floral arch with white and navy drapes'],['5974','elsewhere','Ceremony arch and dressed chairs on a white rug'],['5932','elsewhere','Indoor ceremony aisle with floral stands and arch'],['5995','elsewhere','Terrace ceremony set-up with valley view']];
 var gal=d.getElementById('gal');
 G.forEach(function(g,i){var b=d.createElement('button');b.dataset.c=g[1];b.dataset.i=i;b.setAttribute('aria-label','View photo: '+g[2]);var im=d.createElement('img');im.loading='lazy';im.src='img/'+g[0]+'.jpg';im.alt=g[2];b.appendChild(im);gal.appendChild(b)});
-var vis=G.map(function(_,i){return i}),cur=0;
-d.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
- d.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
- vis=[];[].forEach.call(gal.children,function(c,i){var ok=b.dataset.f==='all'||c.dataset.c===b.dataset.f;c.hidden=!ok;if(ok)vis.push(i)})})});
+var vis=G.map(function(_,i){return i}),cur=0,LIM=12,lim=LIM,flt='all',more=d.getElementById('more');
+function render(){vis=[];var n=0;[].forEach.call(gal.children,function(c,i){var ok=flt==='all'||c.dataset.c===flt;if(ok)vis.push(i);c.hidden=!(ok&&n<lim);if(ok&&n<lim)n++});more.hidden=n>=vis.length}
+d.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){d.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});flt=b.dataset.f;lim=LIM;render()})});
+more.addEventListener('click',function(){lim+=LIM;render()});render();
 var lb=d.getElementById('lb'),li=d.getElementById('lbImg');
 function openLb(i){cur=vis.indexOf(+i);if(cur<0)cur=0;upd();if(!lb.open)lb.showModal()}
 function upd(){var g=G[vis[cur]];li.src='img/'+g[0]+'.jpg';li.alt=g[2];d.getElementById('lbCap').textContent=g[2]+(g[1]==='elsewhere'?' (decoration at another venue)':'');d.getElementById('lbCount').textContent=(cur+1)+' / '+vis.length}
