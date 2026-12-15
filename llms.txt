@@ -1,0 +1,17 @@
+# Bright Light Events
+
+> A private outdoor garden venue in Lusaka, Zambia, for weddings, kitchen parties, bridal showers, birthdays and corporate events, for up to 150 guests. The owner, Beauty Cheelo, also designs and installs wedding and event decoration at other venues.
+
+## Key facts
+- Address: 277 Meanwood Ibex, Lusaka, Zambia
+- Phone and WhatsApp: +260 974 048 815
+- Capacity: up to 150 guests; 2 toilets
+- Viewings are free: contact to arrange a time
+- Included in hire: everything shown in the photos
+- Not included: food and music. Clients may bring their own caterer, DJ and other suppliers; a partner DJ can be hired
+- Tents (stretch tent and larger frame tent) are available at extra cost
+- Decoration service: available at other venues, no garden hire needed
+- Currency: Zambian kwacha (ZMW). Prices are not yet published; ask for a quote
+
+## Pages
+- [Home, venue, decoration, packages, gallery, reviews and contact](https://bright-light-kohl.vercel.app/): single-page site; sections are reached with #venue, #decoration, #packages, #gallery, #reviews and #contact

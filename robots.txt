@@ -1,0 +1,5 @@
+# Bright Light Events. All crawlers, including search and AI assistants, are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://bright-light-kohl.vercel.app/sitemap.xml
