@@ -39,11 +39,28 @@ nav.l a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height
 nav.l a:hover::after,nav.l a[aria-current=page]::after{right:0}nav.l a:hover,nav.l a[aria-current=page]{color:var(--pk)}
 .logo{font-family:var(--fd);font-size:1.7rem;text-align:center;text-decoration:none;white-space:nowrap}
 .enq{justify-self:end;border-bottom:1px solid var(--pk);padding-bottom:2px;color:var(--pk)}
-.mb{display:none;background:none;border:0;font:500 .78rem var(--fb);letter-spacing:.2em;text-transform:uppercase;min-height:44px;padding:0;cursor:pointer;justify-self:start}
+.mb{display:none;align-items:center;gap:.7rem;background:none;border:0;font:500 .78rem var(--fb);letter-spacing:.2em;text-transform:uppercase;min-height:48px;padding:0;cursor:pointer;justify-self:start;color:var(--ink)}
+.mb i{position:relative;width:24px;height:10px;display:block}
+.mb i::before,.mb i::after{content:"";position:absolute;left:0;height:2px;background:currentColor;transition:transform .4s var(--ease),width .3s,top .4s var(--ease)}
+.mb i::before{top:0;width:24px}.mb i::after{top:8px;width:15px}
+.mb[aria-expanded=true] i::before{top:4px;transform:rotate(45deg)}
+.mb[aria-expanded=true] i::after{top:4px;width:24px;transform:rotate(-45deg)}
 .mnav{display:none}
-@media(max-width:1000px){nav.l{display:none}.mb{display:block}header.top .w{grid-template-columns:1fr auto 1fr}
-.mnav{position:fixed;inset:0;background:var(--ink);z-index:35;flex-direction:column;justify-content:center;align-items:center;gap:.9rem;padding-top:4rem;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;display:flex}
-.mnav.open{opacity:1;visibility:visible}.mnav a{font-family:var(--fd);font-size:2.3rem;color:#fff;text-decoration:none}.mnav a:hover{color:var(--pk)}}
+@media(max-width:1000px){nav.l{display:none}.mb{display:inline-flex}header.top .w{grid-template-columns:1fr auto 1fr}
+body.mo header.top{background:var(--ink);border-color:#2a2a2a}body.mo .logo,body.mo .mb{color:#fff}body.mo .enq{color:#ff5fa8;border-color:#ff5fa8}
+.mnav{position:fixed;inset:0;background:radial-gradient(120% 60% at 100% 100%,rgba(212,21,111,.38),transparent 60%),var(--ink);z-index:35;display:flex;flex-direction:column;justify-content:space-between;padding:calc(5.5rem + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-left,0px)) calc(1.6rem + env(safe-area-inset-bottom,0px));overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.mnav.open{opacity:1;visibility:visible}
+.mnav ul{list-style:none;margin:0;padding:0}
+.mnav li{border-bottom:1px solid rgba(255,255,255,.14);overflow:hidden}
+.mnav li a{display:flex;align-items:baseline;gap:1rem;min-height:56px;padding:.55rem 0;font-family:var(--fd);font-weight:500;font-size:clamp(1.9rem,8.5vw,2.8rem);line-height:1.1;color:#fff;text-decoration:none;transform:translateY(100%);transition:transform .6s var(--ease),color .25s}
+.mnav li a span{font:italic 400 1rem var(--fd);color:#ff5fa8;min-width:1.6rem}
+.mnav.open li a{transform:none;transition-delay:calc(.06s*var(--i))}
+.mnav li a[aria-current=page]{color:#ff5fa8;font-style:italic}.mnav li a:active{color:#ff5fa8}
+.mnav .mf{margin-top:1.6rem;display:grid;gap:.8rem;opacity:0;transform:translateY(14px);transition:opacity .5s .5s,transform .5s .5s var(--ease)}
+.mnav.open .mf{opacity:1;transform:none}
+.mnav .mf .btn{width:100%}.mnav .mf .btn.ghost{color:#fff;border-color:#fff}
+@media(max-height:700px){.mnav li a{min-height:46px;padding:.3rem 0;font-size:1.7rem}.mnav .mf{margin-top:1rem}.mnav .mf .btn{min-height:46px}}
+.mnav .mf p{color:#d9d0d4;font-size:.9rem;text-align:center}}
 @media(max-width:520px){.logo{font-size:1.3rem}.enq{font-size:.72rem;letter-spacing:.1em}}
 /* pages */
 [data-page]{display:none}[data-page].on{display:block}
@@ -196,15 +213,35 @@ body[data-pg=home] .fcta,body[data-pg=contact] .fcta{display:none}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:var(--d,0s)}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}*{transition:none!important;animation:none!important}.hero .line span{transform:none}.pic img{transform:none!important}}
+
+/* phones */
+@media(max-width:640px){.note .w span:last-child{display:none}.note{font-size:.8rem;text-align:center}.note .w{justify-content:center}}
+@media(max-width:600px){.gal{columns:2;column-gap:.6rem}.gal button{margin-bottom:.6rem}
+.band{padding-block:3.2rem}.pagehead{padding-block:2.6rem 1rem}
+.pband{height:min(70svh,560px)}.pband .over{padding:5rem 0 2rem}
+.hero{padding-block:2rem 1rem}.facts{margin-top:2rem}.facts .w{gap:.5rem 1.4rem}
+.lede{font-size:1.05rem}.head{margin-bottom:1.4rem}
+.formcard{padding:1.3rem}.btns .btn{flex:1 1 100%}
+.row{padding-block:1.2rem}.dl li{flex-wrap:wrap}
+details summary{font-size:1.2rem;min-height:48px}
+.vid{aspect-ratio:16/10}
+footer{padding-block:2.4rem 6.5rem}.cols{font-size:1rem}
+h1{font-size:clamp(2.3rem,11.5vw,3.4rem)}h2{font-size:clamp(1.9rem,8.6vw,2.8rem)}
+.hero h1{font-size:clamp(2.5rem,12.5vw,3.6rem)}
+.pagehead h1{max-width:none}
+.steps{gap:1.4rem}.num{font-size:clamp(1.9rem,9vw,2.6rem)}}
+@media(max-width:360px){.enq{display:none}}
+@media(max-width:380px){.w{padding-inline:16px}.logo{font-size:1.1rem}.enq{font-size:.68rem;letter-spacing:.06em}.mb{font-size:.72rem;gap:.5rem}.btn{padding:.7rem 1rem;letter-spacing:.14em}.chk h2{font-size:1.6rem}.hv .s{width:50%}.filters button{padding:.5rem .9rem}}
+@media(min-width:601px) and (max-width:1000px){.band{padding-block:4.5rem}.hero .g{gap:2.6rem}.hv{max-width:640px}.gal{columns:3}}
 </style></head><body>
 <div class="note" id="draftNote"><div class="w"><span><b>Draft preview.</b> Highlighted <span class="ph">[bracketed]</span> items are waiting on information from the owner.</span><span>Phone shown: 0974048815 (confirmed)</span></div></div>
 <header class="top" id="hdr"><div class="w">
-  <button class="mb" id="mb" aria-expanded="false" aria-controls="mnav">Menu</button>
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="mnav"><i></i><b style="font-weight:500">Menu</b></button>
   <nav class="l" aria-label="Main"><a href="#home">Home</a><a href="#venue">The Garden</a><a href="#decoration">Decoration</a><a href="#packages">Packages</a></nav>
   <a class="logo" href="#home">Bright Light <em>Events</em></a>
   <div style="display:flex;gap:1.6rem;justify-self:end;align-items:center"><nav class="l" aria-label="More"><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav><a class="enq wa" href="#">Enquire</a></div>
 </div></header>
-<nav class="mnav" id="mnav" aria-label="Menu"><a href="#home">Home</a><a href="#venue">The Garden</a><a href="#decoration">Decoration</a><a href="#packages">Packages</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<nav class="mnav" id="mnav" aria-label="Menu"><ul><li><a href="#home" style="--i:0"><span>01</span>Home</a></li><li><a href="#venue" style="--i:1"><span>02</span>The Garden</a></li><li><a href="#decoration" style="--i:2"><span>03</span>Decoration</a></li><li><a href="#packages" style="--i:3"><span>04</span>Packages</a></li><li><a href="#gallery" style="--i:4"><span>05</span>Gallery</a></li><li><a href="#reviews" style="--i:5"><span>06</span>Reviews</a></li><li><a href="#contact" style="--i:6"><span>07</span>Contact</a></li></ul><div class="mf"><a class="btn pk wa" href="#">Check your date <i>&rarr;</i></a><a class="btn ghost" href="tel:+260974048815">Call 0974048815</a><p>Garden venue and decoration, Lusaka</p></div></nav>
 
 <main>
 <!-- HOME -->
@@ -453,8 +490,10 @@ var pages=['home','venue','decoration','packages','gallery','reviews','contact']
 var titles={home:'Bright Light Events | Garden venue and decoration, Lusaka',venue:'The Garden | Bright Light Events',decoration:'Decoration | Bright Light Events',packages:'Packages and prices | Bright Light Events',gallery:'Gallery | Bright Light Events',reviews:'Reviews | Bright Light Events',contact:'Contact | Bright Light Events'};
 var waMsg={home:'Hello Bright Light Events, I would like to check a date.',venue:'Hello Bright Light Events, I would like to book a viewing of the garden.',decoration:'Hello Bright Light Events, I would like a decoration quote.',packages:'Hello Bright Light Events, please send me a quote.',gallery:'Hello Bright Light Events, I loved your photos and would like to check a date.',reviews:'Hello Bright Light Events, I would like to check a date.',contact:'Hello Bright Light Events, I would like to check a date.'};
 var mnav=d.getElementById('mnav'),mb=d.getElementById('mb');
-function closeMenu(){mnav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='Menu';d.body.style.overflow=''}
-mb.addEventListener('click',function(){var o=mnav.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu';d.body.style.overflow=o?'hidden':''});
+function closeMenu(){mnav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.querySelector('b').textContent='Menu';d.body.style.overflow='';d.body.classList.remove('mo')}
+mb.addEventListener('click',function(){var o=mnav.classList.toggle('open');if(o){scrollTo(0,0);mnav.style.paddingTop=(d.getElementById('hdr').getBoundingClientRect().bottom+14)+'px'}mb.setAttribute('aria-expanded',o);mb.querySelector('b').textContent=o?'Close':'Menu';d.body.style.overflow=o?'hidden':'';d.body.classList.toggle('mo',o)});
+addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
+matchMedia('(min-width:1001px)').addEventListener('change',function(e){if(e.matches)closeMenu()});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -5% 0px'});
 function observe(pg){pg.querySelectorAll('.rv').forEach(function(el){if(!el.classList.contains('in'))io.observe(el)})}
 function show(){
